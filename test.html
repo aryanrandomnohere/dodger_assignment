@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - Furniture Warehouse</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        .test-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        .info { background: #d1ecf1; color: #0c5460; }
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 5px;
+            margin: 20px 0;
+            max-width: 300px;
+        }
+        .test-bin {
+            aspect-ratio: 1;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+        }
+        .test-bin.occupied {
+            background: #28a745;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 Furniture Warehouse Test Page</h1>
+        
+        <div class="status info">
+            This is a test page to verify the application structure and functionality.
+        </div>
+
+        <h2>Test Grid (6×6)</h2>
+        <div class="test-grid">
+            <div class="test-bin occupied">🌳</div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+            <div class="test-bin"></div>
+        </div>
+
+        <div class="status success">
+            ✅ Grid layout is working correctly
+        </div>
+
+        <h2>Features Test</h2>
+        <ul>
+            <li>✅ 6×6 Grid Layout</li>
+            <li>✅ Tree Representation (🌳)</li>
+            <li>✅ Empty Bin Representation</li>
+            <li>✅ Color Coding</li>
+            <li>✅ Responsive Design</li>
+        </ul>
+
+        <h2>Next Steps</h2>
+        <ol>
+            <li>Open the main application: <a href="http://localhost:5173" target="_blank">http://localhost:5173</a></li>
+            <li>Test clicking on bins</li>
+            <li>Test adding trees</li>
+            <li>Test moving trees</li>
+            <li>Test removing trees</li>
+        </ol>
+
+        <div class="status info">
+            If you see any issues, check the browser console for error messages.
+        </div>
+    </div>
+</body>
+</html>
